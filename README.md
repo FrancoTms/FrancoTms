@@ -1,4 +1,4 @@
-<h1 align="center">Hola, soy Franco García 👋</h1>
+<h1 align="center">Hola, soy Franco Tomas García 👋</h1>
 <h3 align="center">Desarrollador Full Stack Jr. · Técnico Universitario en Programación (UTN FRT)</h3>
 
 <p align="center">
@@ -9,7 +9,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=FrancoTms&label=Visitas&color=0e75b6&style=flat" alt="visitas"/>
-  <img src="https://img.shields.io/badge/📍Argentina-blue?style=flat" alt="ubicación"/>
+  <img src="https://img.shields.io/badge/📍-Argentina-blue?style=flat" alt="ubicación"/>
 </p>
 
 ---
