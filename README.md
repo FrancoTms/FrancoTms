@@ -9,8 +9,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=FrancoTms&label=Visitas&color=0e75b6&style=flat" alt="visitas"/>
-  <img src="https://img.shields.io/badge/📍-Tucumán,%20Argentina-blue?style=flat" alt="ubicación"/>
-  <img src="https://img.shields.io/badge/Estado-Buscando%20mi%20primer%20rol%20IT-brightgreen?style=flat" alt="estado"/>
+  <img src="https://img.shields.io/badge/📍Argentina-blue?style=flat" alt="ubicación"/>
 </p>
 
 ---
@@ -55,11 +54,6 @@
 ---
 
 ### 📈 Estadísticas
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=tokyonight&hide_border=true" />
